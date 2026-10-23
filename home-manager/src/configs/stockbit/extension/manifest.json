@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Stockbit Terminal in-app tabs",
+  "version": "1.0",
+  "description": "Klik emiten membuka tab di dalam Terminal, bukan jendela browser baru",
+  "content_scripts": [
+    {
+      "matches": ["https://terminal.stockbit.com/*"],
+      "js": ["in-app-tabs.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    }
+  ]
+}
