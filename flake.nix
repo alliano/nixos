@@ -3,6 +3,9 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/9755fc6210088c24e6a0d95d484776c6dcad4e3d";
+    
+    # only for vscode
+    nixpkgs-vscode.url="github:NixOS/nixpkgs/master";
 
     # newer nixpkgs, only for packages missing in the main pin (e.g. winboat)
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/3ed67ec0a4d3c7ab4ae1f04f8ee8df07bfa506a2";

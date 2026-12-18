@@ -151,6 +151,22 @@
         "type": "github"
       }
     },
+    "nixpkgs-vscode": {
+      "locked": {
+        "lastModified": 1797582671,
+        "narHash": "sha256-+72mAtKVbuc0SvRKhCxNZWLNyUm25cPBSgF0CuUvAA0=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "93a6cb1bebc61a61f352dfe4eff06c9f2e618abc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "master",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs-wordcraft": {
       "locked": {
         "lastModified": 1788316716,
@@ -190,6 +206,7 @@
         "iwmenu": "iwmenu",
         "nixpkgs": "nixpkgs_2",
         "nixpkgs-unstable": "nixpkgs-unstable",
+        "nixpkgs-vscode": "nixpkgs-vscode",
         "nixpkgs-wordcraft": "nixpkgs-wordcraft",
         "scls": "scls"
       }
