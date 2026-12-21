@@ -34,6 +34,13 @@
       url = "github:e-tho/iwmenu";
     };
 
+    # serena, the coding-agent MCP server. Pinned to the revision that was
+    # installed with `nix profile`. It does not follow our nixpkgs on purpose, so
+    # it builds with the nixpkgs from its own lock, exactly as that install did.
+    serena = {
+      url = "github:oraios/serena/15c49a362957deeb31adacabe482ec1e32b1667c";
+    };
+
     # nix flake utils to build each system
     flake-utils = {
       url = "github:numtide/flake-utils";
